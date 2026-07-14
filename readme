@@ -1,16 +1,22 @@
 
-	~ Description:
+	mc: morse encoder and decoder
+
+ABOUT
 	'mc' is a morse encoder and decoder written in x86_64 for the seek of learning, yet it works
 	perfectly even though nobody is ever going to use this jaja
 
-	~ Usage
+RUN
 	$ make
 	$ ./mc [mode] "[message]"
 
 	where mode can either be 'm' for translating morse code into text or 't' for doing the opposite
 
-	~ minor issues
+MINOR ISSUES
 	when the mode selected is 'm', the user will have to add a trailing space to the message since
 	whenever a whitespace is found the code previous to that space is translated, if no space is added
 	the last code will not be taken into account.
+
+AUTHOR
+	Juan Diego PM (h0p3so)
+
 
